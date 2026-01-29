@@ -1,0 +1,505 @@
+{
+  "info": {
+    "_postman_id": "01f27438-73ce-45f6-b558-abe9320a13c6",
+    "name": "GestionClientesCFA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51935010",
+    "_collection_link": "https://go.postman.co/collection/51935010-01f27438-73ce-45f6-b558-abe9320a13c6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Clientes",
+      "item": [
+        {
+          "name": "ObtenerTodosLosclientes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/clientes",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CrearCliente",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"tipoDocumentoID\": 1,\r\n  \"generoID\": 2,\r\n  \"numDocumento\": 1037270214,\r\n  \"nombres\": \"Mariana\",\r\n  \"apellido1\": \"Yarse\",\r\n  \"apellido2\": \"\",\r\n  \"fechaNacimiento\": \"1998-12-22\",\r\n  \"email\": \"myarse@gmail.com\",\r\n  \"telefonos\": [\r\n    {\r\n      \"tipoTelefonoID\": 1,\r\n      \"numTelefono\": \"319607781\"\r\n    },\r\n    {\r\n      \"tipoTelefonoID\": 2,\r\n      \"numTelefono\": \"302607784\"\r\n    }\r\n  ],\r\n  \"direcciones\": [\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 41 N20-30\"\r\n    },\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"calle 43 N19-30\"\r\n    }\r\n  ]\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/clientes",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ObtenerUnCliente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/clientes/1",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ActualizarUnCliente",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/clientes/4",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "BuscarPorNombre",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"tipoDocumentoID\": 1,\r\n  \"generoID\": 2,\r\n  \"numDocumento\": 1017270211,\r\n  \"nombres\": \"Josepo\",\r\n  \"apellido1\": \"pepo\",\r\n  \"apellido2\": \"\",\r\n  \"fechaNacimiento\": \"1998-05-19\",\r\n  \"email\": \"jpepo@gmail.com\",\r\n  \"telefonos\": [\r\n    {\r\n      \"tipoTelefonoID\": 1,\r\n      \"numTelefono\": \"301607781\"\r\n    },\r\n    {\r\n      \"tipoTelefonoID\": 2,\r\n      \"numTelefono\": \"301607781\"\r\n    }\r\n  ],\r\n  \"direcciones\": [\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 41 N20-30\"\r\n    },\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 42 N20-30\"\r\n    }\r\n  ]\r\n}\r\n"
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/clientes/porNombre?nombre=an",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                "porNombre"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "an",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "BuscarPorDocumento",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"tipoDocumentoID\": 1,\r\n  \"generoID\": 2,\r\n  \"numDocumento\": 1017270211,\r\n  \"nombres\": \"Josepo\",\r\n  \"apellido1\": \"pepo\",\r\n  \"apellido2\": \"\",\r\n  \"fechaNacimiento\": \"1998-05-19\",\r\n  \"email\": \"jpepo@gmail.com\",\r\n  \"telefonos\": [\r\n    {\r\n      \"tipoTelefonoID\": 1,\r\n      \"numTelefono\": \"301607781\"\r\n    },\r\n    {\r\n      \"tipoTelefonoID\": 2,\r\n      \"numTelefono\": \"301607781\"\r\n    }\r\n  ],\r\n  \"direcciones\": [\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 41 N20-30\"\r\n    },\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 42 N20-30\"\r\n    }\r\n  ]\r\n}\r\n"
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/clientes/porDocumento?numDocumento=10",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                "porDocumento"
+              ],
+              "query": [
+                {
+                  "key": "numDocumento",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "BuscarPorFechaNacimiento",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"tipoDocumentoID\": 1,\r\n  \"generoID\": 2,\r\n  \"numDocumento\": 1017270211,\r\n  \"nombres\": \"Josepo\",\r\n  \"apellido1\": \"pepo\",\r\n  \"apellido2\": \"\",\r\n  \"fechaNacimiento\": \"1998-05-19\",\r\n  \"email\": \"jpepo@gmail.com\",\r\n  \"telefonos\": [\r\n    {\r\n      \"tipoTelefonoID\": 1,\r\n      \"numTelefono\": \"301607781\"\r\n    },\r\n    {\r\n      \"tipoTelefonoID\": 2,\r\n      \"numTelefono\": \"301607781\"\r\n    }\r\n  ],\r\n  \"direcciones\": [\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 41 N20-30\"\r\n    },\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 42 N20-30\"\r\n    }\r\n  ]\r\n}\r\n"
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/clientes/porRangoFechaNacimiento?fechaInicio=1997-09-01&fechaFin=1997-09-30",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                "porRangoFechaNacimiento"
+              ],
+              "query": [
+                {
+                  "key": "fechaInicio",
+                  "value": "1997-09-01",
+                  "type": "text"
+                },
+                {
+                  "key": "fechaFin",
+                  "value": "1997-09-30",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "MasDeUnTelefono",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"tipoDocumentoID\": 1,\r\n  \"generoID\": 2,\r\n  \"numDocumento\": 1017270211,\r\n  \"nombres\": \"Josepo\",\r\n  \"apellido1\": \"pepo\",\r\n  \"apellido2\": \"\",\r\n  \"fechaNacimiento\": \"1998-05-19\",\r\n  \"email\": \"jpepo@gmail.com\",\r\n  \"telefonos\": [\r\n    {\r\n      \"tipoTelefonoID\": 1,\r\n      \"numTelefono\": \"301607781\"\r\n    },\r\n    {\r\n      \"tipoTelefonoID\": 2,\r\n      \"numTelefono\": \"301607781\"\r\n    }\r\n  ],\r\n  \"direcciones\": [\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 41 N20-30\"\r\n    },\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 42 N20-30\"\r\n    }\r\n  ]\r\n}\r\n"
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/clientes/masDeUnTelefono",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                "masDeUnTelefono"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "MasDeUnaDireccion",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"tipoDocumentoID\": 1,\r\n  \"generoID\": 2,\r\n  \"numDocumento\": 1017270211,\r\n  \"nombres\": \"Josepo\",\r\n  \"apellido1\": \"pepo\",\r\n  \"apellido2\": \"\",\r\n  \"fechaNacimiento\": \"1998-05-19\",\r\n  \"email\": \"jpepo@gmail.com\",\r\n  \"telefonos\": [\r\n    {\r\n      \"tipoTelefonoID\": 1,\r\n      \"numTelefono\": \"301607781\"\r\n    },\r\n    {\r\n      \"tipoTelefonoID\": 2,\r\n      \"numTelefono\": \"301607781\"\r\n    }\r\n  ],\r\n  \"direcciones\": [\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 41 N20-30\"\r\n    },\r\n    {\r\n      \"tipoDireccionID\": 1,\r\n      \"direccion\": \"carrera 42 N20-30\"\r\n    }\r\n  ]\r\n}\r\n"
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/clientes/masDeUnaDireccion",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                "masDeUnaDireccion"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Telefonos",
+      "item": [
+        {
+          "name": "TelefonosPorCliente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/telefonos/1",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "telefonos",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CrearTelefono",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"clienteID\": 1,\r\n  \"tipoTelefonoID\": 2,\r\n  \"numTelefono\": \"3196952354\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/telefonos",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "telefonos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EliminarTelefono",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/telefonos/7",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "telefonos",
+                "7"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Direcciones",
+      "item": [
+        {
+          "name": "DireccionPorCliente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/direcciones/1",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "direcciones",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CrearDireccion",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"clienteID\": 1,\r\n  \"tipoDireccionID\": 2,\r\n  \"direccionFisica\": \"calle 58#34A-245, Boton\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseURL}}/api/direcciones",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "direcciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EliminarDireccion",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/direcciones/7",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "direcciones",
+                "7"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Tipos",
+      "item": [
+        {
+          "name": "TipoDocumento",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/tipos/tipodocumento",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "tipos",
+                "tipodocumento"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TipoGenero",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/tipos/tipogenero",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "tipos",
+                "tipogenero"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TipoTelefono",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/tipos/tipotelefono",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "tipos",
+                "tipotelefono"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TipoDireccion",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseURL}}/api/tipos/tipodireccion",
+              "host": [
+                "{{baseURL}}"
+              ],
+              "path": [
+                "api",
+                "tipos",
+                "tipodireccion"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseURL",
+      "value": ""
+    }
+  ]
+}

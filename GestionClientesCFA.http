@@ -1,0 +1,6 @@
+@GestionClientesCFA_HostAddress = http://localhost:5147
+
+GET {{GestionClientesCFA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
